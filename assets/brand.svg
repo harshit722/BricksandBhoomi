@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 230" role="img" aria-labelledby="title desc">
+<title id="title">Brick &amp; Bhoomi</title><desc id="desc">Brick &amp; Bhoomi — Architecture, Engineering, Design</desc>
+<g fill="none" stroke="#252623" stroke-width="9" stroke-linejoin="round">
+<path d="M34 22H117C168 22 190 48 190 83C190 111 172 129 143 137C177 144 198 165 198 192C198 216 178 226 143 226H34Z"/>
+<path d="M34 22V226M34 137H142C176 137 198 157 198 184"/>
+</g>
+<g fill="none" stroke="#A96342" stroke-width="2.8" stroke-linecap="round" opacity=".9">
+<path d="M45 34C83 34 90 77 133 77C164 77 175 96 166 111C154 130 117 117 90 132C67 144 59 164 45 181"/>
+<path d="M45 51C75 51 89 92 130 92C157 92 166 105 153 117C137 131 106 126 82 147C66 161 59 179 45 197"/>
+<path d="M45 70C70 70 89 107 125 107C146 107 151 118 137 130C119 145 94 140 75 161C61 176 54 193 45 209"/>
+<path d="M45 153C80 153 87 177 121 177C157 177 167 190 152 203C137 216 103 198 76 214"/>
+<path d="M45 171C75 171 89 194 120 194C143 194 151 204 139 215"/>
+</g>
+<path d="M235 34V210" stroke="#A96342" stroke-width="3"/>
+<g fill="#252623" font-family="Arial,Helvetica,sans-serif" font-weight="700" letter-spacing="5">
+<text x="273" y="112" font-size="76">BRICK &amp;</text><text x="273" y="190" font-size="76">BHOOMI</text>
+</g>
+<g font-family="Arial,Helvetica,sans-serif" font-size="20" font-weight="600" letter-spacing="5" fill="#252623">
+<text x="277" y="222">ARCHITECTURE</text><circle cx="504" cy="215" r="5" fill="#A96342"/><text x="529" y="222">ENGINEERING</text><circle cx="748" cy="215" r="5" fill="#A96342"/><text x="773" y="222">DESIGN</text>
+</g></svg>
