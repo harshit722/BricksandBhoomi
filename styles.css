@@ -180,3 +180,24 @@
 
 /* Process rail: clean pinned horizontal sequence */
 .process{position:relative;min-height:100svh;display:flex;flex-direction:column;justify-content:center}.process-track{margin-top:clamp(52px,7vh,88px);padding-right:9vw}.process-panel{flex:0 0 clamp(300px,36vw,500px);box-sizing:border-box}.process-panel:last-child{margin-right:9vw}@media(max-width:767px){.process{min-height:0;display:block;padding:85px 0 40px}.process-track{width:auto;overflow-x:auto;scroll-snap-type:x mandatory;margin:48px 0 30px;padding:0 7vw 12px;scrollbar-width:none}.process-track::-webkit-scrollbar{display:none}.process-panel{flex:0 0 82vw;scroll-snap-align:start;height:330px;margin-right:16px}.process-panel:last-child{margin-right:7vw}.process-progress{margin:0 7vw}}
+
+/* Deterministic process rail layout and isolated engineering scenes */
+.engineering-stage{isolation:isolate}
+.stage-scene{z-index:0;contain:layout paint}
+.stage-scene:not(.is-active){pointer-events:none}
+.stage-scene.is-active{z-index:2}
+.process{position:relative;display:block;overflow:hidden;min-height:0;padding:clamp(88px,10vh,130px) 0 55px}
+.process-intro{position:relative}
+.process-track{display:flex;flex-wrap:nowrap;gap:0;width:max-content;max-width:none;margin:clamp(48px,7vh,82px) 9vw 35px;padding:0 0 0 0;will-change:transform}
+.process-panel{display:block;flex:0 0 clamp(300px,36vw,500px);width:clamp(300px,36vw,500px);min-width:0;box-sizing:border-box;margin:0 45px 0 0}
+.process-panel:last-child{margin-right:9vw}
+.process-panel .panel-line{transform:scaleX(0);transform-origin:left center}
+.process-progress{margin:0 9vw}
+@media(max-width:767px){
+ .process{display:block;min-height:0;padding:85px 0 40px}
+ .process-track{width:auto;max-width:none;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;margin:45px 7vw 25px;padding:0 7vw 12px;transform:none!important}
+ .process-track::-webkit-scrollbar{display:none}
+ .process-panel{flex:0 0 82vw;width:82vw;height:330px;margin:0 16px 0 0;padding-right:25px;scroll-snap-align:start}
+ .process-panel:last-child{margin-right:7vw}
+ .process-progress{margin:0 7vw}
+}
