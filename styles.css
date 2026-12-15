@@ -174,3 +174,29 @@
 @media(max-width:980px){.service-cards-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.service-image-card{min-height:450px}.service-card-copy{min-height:205px}.service-card-image{height:235px}}
 @media(max-width:600px){.service-cards-grid{grid-template-columns:1fr;gap:14px}.service-image-card{min-height:0;display:grid;grid-template-columns:1fr 42%;min-height:235px}.service-card-copy{min-height:235px;padding:22px 18px}.service-card-copy h3{font-size:23px}.service-card-copy p{font-size:11px}.service-card-image{height:100%;min-height:235px}.service-card-image img{transform:scale(1.04)}}
 @media(prefers-reduced-motion:reduce){.service-image-card,.service-card-image img{transition:none}}
+
+/* Services — two-row editorial image grid */
+.services{background:#e9e4da;overflow:visible}
+.service-grid-heading,.service-grid-foot{display:flex;justify-content:space-between;align-items:center;font-size:8px;letter-spacing:1.7px;color:#77736a}
+.service-grid-heading{padding:0 0 16px;border-bottom:1px solid rgba(41,43,40,.2)}
+.service-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:22px 18px;margin-top:22px}
+.service-tile{min-width:0;background:#f5f2eb;display:flex;flex-direction:column;overflow:hidden;box-shadow:0 1px 0 rgba(41,43,40,.08);transition:transform .45s cubic-bezier(.2,.7,.2,1),box-shadow .45s}
+.service-tile:hover{transform:translateY(-6px);box-shadow:0 18px 38px rgba(41,43,40,.11)}
+.service-tile-media{position:relative;aspect-ratio:4/3;overflow:hidden;background:#d8d2c7}
+.service-tile-media:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(25,26,24,.12),transparent 28%,rgba(25,26,24,.08));pointer-events:none}
+.service-tile-media img{display:block;width:100%;height:100%;object-fit:cover;object-position:center;image-rendering:auto;transform:scale(1.001);transition:transform .8s cubic-bezier(.2,.7,.2,1);filter:none}
+.service-tile:hover .service-tile-media img{transform:scale(1.045)}
+.service-tile-number{position:absolute;z-index:2;top:15px;left:16px;color:#fff;font-size:9px;letter-spacing:1.8px;text-shadow:0 1px 8px rgba(0,0,0,.35)}
+.service-tile-open{position:absolute;z-index:2;right:14px;bottom:13px;width:34px;height:34px;border:1px solid rgba(255,255,255,.72);border-radius:50%;display:grid;place-items:center;color:#fff;font-size:15px;opacity:0;transform:translateY(5px);transition:opacity .3s,transform .3s}
+.service-tile:hover .service-tile-open{opacity:1;transform:translateY(0)}
+.service-tile-copy{padding:22px 22px 20px;min-height:158px;display:flex;flex-direction:column;justify-content:space-between;gap:16px;color:#292b28}
+.service-tile-copy h3{font:600 clamp(20px,1.75vw,27px)/1.12 var(--display);letter-spacing:-1.05px;margin:0 0 10px;max-width:100%;overflow-wrap:normal}
+.service-tile-copy p{font-size:14px;line-height:1.65;color:#55544e;margin:0;max-width:38ch}
+.service-tile-index{font-size:8px;letter-spacing:1.7px;color:#9a654f}
+.service-grid-foot{margin-top:25px;padding-top:17px;border-top:1px solid rgba(41,43,40,.2)}
+.service-grid-foot a{color:#292b28;text-decoration:none;border-bottom:1px solid #292b28;padding-bottom:7px}
+.service-grid-foot b{color:#a65f43;margin-left:12px}
+@media(min-width:1500px){.service-grid{gap:26px 22px}.service-tile-copy{padding:25px 26px;min-height:172px}.service-tile-copy h3{font-size:clamp(24px,1.55vw,31px)}.service-tile-copy p{font-size:15px;line-height:1.7}}
+@media(max-width:1050px){.service-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}.service-tile-copy{min-height:145px}}
+@media(max-width:600px){.service-grid-heading,.service-grid-foot{font-size:7px;letter-spacing:1px;gap:12px}.service-grid{grid-template-columns:1fr;gap:18px;margin-top:16px}.service-tile{display:grid;grid-template-columns:43% 57%;min-height:170px}.service-tile-media{aspect-ratio:auto;min-height:170px}.service-tile-copy{padding:17px 15px;min-height:170px}.service-tile-copy h3{font-size:clamp(19px,5vw,24px);margin-bottom:8px}.service-tile-copy p{font-size:12px;line-height:1.55}.service-tile-open{display:none}.service-grid-foot{align-items:flex-start;line-height:1.6}.service-grid-foot a{white-space:nowrap}}
+@media(prefers-reduced-motion:reduce){.service-tile,.service-tile-media img,.service-tile-open{transition:none}}
