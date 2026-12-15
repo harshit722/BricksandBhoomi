@@ -201,3 +201,5 @@
  .process-panel:last-child{margin-right:7vw}
  .process-progress{margin:0 7vw}
 }
+
+.process-progress i{width:100%;transform:scaleX(0);transform-origin:left center}
