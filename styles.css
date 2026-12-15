@@ -200,3 +200,13 @@
 @media(max-width:1050px){.service-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}.service-tile-copy{min-height:145px}}
 @media(max-width:600px){.service-grid-heading,.service-grid-foot{font-size:7px;letter-spacing:1px;gap:12px}.service-grid{grid-template-columns:1fr;gap:18px;margin-top:16px}.service-tile{display:grid;grid-template-columns:43% 57%;min-height:170px}.service-tile-media{aspect-ratio:auto;min-height:170px}.service-tile-copy{padding:17px 15px;min-height:170px}.service-tile-copy h3{font-size:clamp(19px,5vw,24px);margin-bottom:8px}.service-tile-copy p{font-size:12px;line-height:1.55}.service-tile-open{display:none}.service-grid-foot{align-items:flex-start;line-height:1.6}.service-grid-foot a{white-space:nowrap}}
 @media(prefers-reduced-motion:reduce){.service-tile,.service-tile-media img,.service-tile-open{transition:none}}
+
+/* Exact two-row rhythm: four cards above, five below */
+@media(min-width:1051px){
+ .service-grid{grid-template-columns:repeat(20,minmax(0,1fr))}
+ .service-tile:nth-child(-n+4){grid-column:span 5}
+ .service-tile:nth-child(n+5){grid-column:span 4}
+ .service-tile:nth-child(n+5) .service-tile-copy{padding-left:17px;padding-right:17px}
+ .service-tile:nth-child(n+5) .service-tile-copy h3{font-size:clamp(20px,1.45vw,25px)}
+ .service-tile:nth-child(n+5) .service-tile-copy p{font-size:13px}
+}
